@@ -1,5 +1,6 @@
-- 👋 Hi, I’m @DonWilbrink
+- 👋 Hi, I’m @DeboraWilbrink
 - 👀 I’m interested in Pascal, Delphi, Lazarus, Web programming and Android programming
+- I'm transgender and changed my name to Debora
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me d.wilbrink@hccnet.nl
 
